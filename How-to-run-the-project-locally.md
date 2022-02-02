@@ -1,3 +1,4 @@
+**Steps**
 1) Clone the project.
 2) Run the main class.
 3) Go to localhost:8080 for the web app itself.
