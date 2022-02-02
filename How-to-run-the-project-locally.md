@@ -1,0 +1,5 @@
+## How to run the project locally
+1) Clone the project.
+2) Run the main class.
+3) Go to localhost:8080 for the web app itself.
+4) You can interact with the application directly through the console.
